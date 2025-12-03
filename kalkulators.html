@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="lv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asinsspiediena Kalkulators</title>
+    <link rel="stylesheet" href="stili.css">
+    <script src="funkcijas.js"></script>
+</head>
+
+<body>
+    <div class="konteiners">
+        <h1>Asinsspiediena Kalkulators</h1>
+
+        <div class="forma">
+            <div class="rinda">
+                <div class="lauks">
+                    <label>Sistoliskais (augšējais)</label>
+                    <input id="sist" type="number" placeholder="piem. 120">
+                </div>
+
+                <div class="lauks">
+                    <label>Diastoliskais (apakšējais)</label>
+                    <input id="diast" type="number" placeholder="piem. 80">
+                </div>
+            </div>
+
+            <div class="rinda">
+                <div class="lauks">
+                    <label>Pulss (nav obligāts)</label>
+                    <input id="pulss" type="number" placeholder="piem. 70">
+                </div>
+
+                <div class="lauks">
+                    <label>Vecums (nav obligāts)</label>
+                    <input id="vecums" type="number" placeholder="piem. 25">
+                </div>
+            </div>
+
+            <div class="pogas">
+                <button onclick="aprekinatAsinsspiedienu()">Aprēķināt</button>
+                <button onclick="notirit()">Notīrīt</button>
+            </div>
+        </div>
+        
+        <div id="rezultati" class="rezultatu-sekcija">
+            <div id="statusaZime" class="statusa-zime"></div>
+            
+            <div class="rezultatu-klase">
+                <div class="klase">
+                    <h3>Klasifikācija</h3>
+                    <div id="klasifikacija" class="vertiba">—</div>
+                </div>
+                <div class="klase">
+                    <h3>Vidējais arteriālais spiediens</h3>
+                    <div id="map" class="vertiba">— mmHg</div>
+                </div>
+                <div class="klase">
+                    <h3>Pulsa spiediens</h3>
+                    <div id="pulsaSpiediens" class="vertiba">— mmHg</div>
+                </div>
+            </div>
+
+            <div class="apraksta-sadala">
+                <p><strong>Sistoliskais:</strong> <span id="sisInfo">—</span> mmHg</p>
+                <p><strong>Diastoliskais:</strong> <span id="diaInfo">—</span> mmHg</p>
+                <p id="pulsaInfo" style="display:none;"><strong>Pulss:</strong> <span id="pulsaVertiba">—</span> sitieni/min</p>
+                <p id="vecumaInfo" style="display:none;"><strong>Vecums:</strong> <span id="vecumaVertiba">—</span> gadi</p>
+            </div>
+
+            <div id="bridinajumi"></div>
+        </div>
+    </div>
+</body>
+</html>
