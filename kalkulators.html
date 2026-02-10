@@ -17,24 +17,24 @@
             <div class="rinda">
                 <div class="lauks">
                     <label>Sistoliskais (augšējais)</label>
-                    <input id="sist" type="number" placeholder="piem. 120">
+                    <input id="sist" type="number" min="1" step="1" placeholder="piem. 120">
                 </div>
 
                 <div class="lauks">
                     <label>Diastoliskais (apakšējais)</label>
-                    <input id="diast" type="number" placeholder="piem. 80">
+                    <input id="diast" type="number" min="1" step="1" placeholder="piem. 80">
                 </div>
             </div>
 
             <div class="rinda">
                 <div class="lauks">
                     <label>Pulss (nav obligāts)</label>
-                    <input id="pulss" type="number" placeholder="piem. 70">
+                    <input id="pulss" type="number" min="1" step="1" placeholder="piem. 70">
                 </div>
 
                 <div class="lauks">
                     <label>Vecums (nav obligāts)</label>
-                    <input id="vecums" type="number" placeholder="piem. 25">
+                    <input id="vecums" type="number" min="1" step="1" placeholder="piem. 25">
                 </div>
             </div>
 
@@ -43,10 +43,10 @@
                 <button onclick="notirit()">Notīrīt</button>
             </div>
         </div>
-        
+
         <div id="rezultati" class="rezultatu-sekcija">
             <div id="statusaZime" class="statusa-zime"></div>
-            
+
             <div class="rezultatu-klase">
                 <div class="klase">
                     <h3>Klasifikācija</h3>
@@ -69,8 +69,9 @@
                 <p id="vecumaInfo" style="display:none;"><strong>Vecums:</strong> <span id="vecumaVertiba">—</span> gadi</p>
             </div>
 
-            <div id="bridinajumi"></div>
+            <div id="bridinajumi" class="bridinajumi"></div>
         </div>
     </div>
 </body>
+
 </html>
